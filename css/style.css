@@ -1,0 +1,1117 @@
+/* ===========================
+   BeautyFlow - Base
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f7f4fb;
+    font-family:'Poppins',sans-serif;
+    color:#2b2b2b;
+    display:flex;
+    justify-content:center;
+    min-height:100vh;
+}
+/* Controle de telas do aplicativo */
+
+.screen {
+    display: none;
+    animation: fadeScreen .25s ease;
+}
+
+.screen.active {
+    display: block;
+}
+
+
+@keyframes fadeScreen {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.app-shell{
+    width:100%;
+    max-width:430px;
+    padding:25px 20px 120px;
+}
+
+/* ===========================
+   TOPO
+=========================== */
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.brand-logo{
+    width:85px;
+    height:85px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#f7c9dd,#d8c8ff);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(210,120,180,.18);
+    flex-shrink:0;
+}
+
+.logo-mark{
+    font-size:18px;
+    font-weight:700;
+    color:white;
+    text-align:center;
+    line-height:18px;
+}
+
+.logo-name{
+    display:none;
+}
+
+.brand-text h1{
+    font-size:20px;
+    font-weight:700;
+}
+
+.brand-text p{
+    color:#999;
+    font-size:14px;
+}
+
+.icon-button{
+    width:48px;
+    height:48px;
+    border:none;
+    border-radius:50%;
+    background:white;
+    cursor:pointer;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+}
+
+.material-symbols-rounded{
+    font-size:24px;
+}
+
+.notification-dot{
+    position:absolute;
+    top:10px;
+    right:10px;
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:#ff4d79;
+}
+
+/* ===========================
+   CARDS SUPERIORES
+=========================== */
+
+.metrics-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.metric-card{
+
+    background:white;
+    border-radius:22px;
+    padding:18px;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 8px 22px rgba(0,0,0,.05);
+
+}
+
+.metric-head{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.metric-head p{
+    font-size:13px;
+    color:#777;
+}
+
+.metric-card strong{
+
+    display:block;
+    margin-top:10px;
+    font-size:22px;
+    font-weight:700;
+
+}
+
+.soft-icon{
+
+    width:42px;
+    height:42px;
+    border-radius:14px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.soft-icon.purple{
+
+    background:#ede4ff;
+    color:#7d57ff;
+
+}
+
+.soft-icon.pink{
+
+    background:#ffe3ee;
+    color:#ff5f98;
+
+}
+
+.card-wave{
+
+    position:absolute;
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:rgba(170,140,255,.08);
+    right:-25px;
+    bottom:-25px;
+
+}
+
+.pink-wave{
+
+    background:rgba(255,130,170,.08);
+
+}
+/* ===========================
+   PRÓXIMO ATENDIMENTO
+=========================== */
+
+.appointment-card{
+
+    background:linear-gradient(135deg,#ffffff,#fcf8ff);
+    border-radius:30px;
+    padding:20px;
+    margin-bottom:25px;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 12px 30px rgba(0,0,0,.06);
+
+}
+
+.line-art{
+
+    position:absolute;
+    width:240px;
+    height:240px;
+    border-radius:50%;
+    border:2px solid rgba(220,180,255,.18);
+    top:-120px;
+    right:-120px;
+
+}
+
+.client-photo{
+
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    overflow:hidden;
+    margin-bottom:15px;
+    border:4px solid white;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.client-photo img{
+
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+}
+
+.appointment-content{
+
+    position:relative;
+    z-index:2;
+
+}
+
+.appointment-menu{
+
+    position:absolute;
+    top:0;
+    right:0;
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+
+}
+
+.appointment-menu span{
+
+    width:5px;
+    height:5px;
+    border-radius:50%;
+    background:#bbb;
+
+}
+
+.eyebrow{
+
+    color:#b678d5;
+    font-size:13px;
+    margin-bottom:5px;
+
+}
+
+.appointment-content h2{
+
+    font-size:24px;
+    margin-bottom:18px;
+
+}
+
+.appointment-details{
+
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-bottom:20px;
+
+}
+
+.detail-row{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+}
+
+.detail-row .material-symbols-rounded{
+
+    width:42px;
+    height:42px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f6eefe;
+    border-radius:14px;
+    color:#b678d5;
+    font-size:22px;
+
+}
+
+.detail-row p{
+
+    color:#999;
+    font-size:12px;
+
+}
+
+.detail-row strong{
+
+    font-size:15px;
+
+}
+
+.primary-button{
+
+    width:100%;
+    border:none;
+    border-radius:18px;
+    padding:16px;
+    cursor:pointer;
+    background:linear-gradient(135deg,#f8bdd5,#d7b9ff);
+    color:white;
+    font-size:15px;
+    font-weight:600;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+    transition:.25s;
+
+}
+
+.primary-button:hover{
+
+    transform:translateY(-2px);
+
+}
+/* ===========================
+   AÇÕES RÁPIDAS
+=========================== */
+
+.quick-actions{
+    margin-top:25px;
+    margin-bottom:35px;
+}
+
+.quick-actions h2{
+    font-size:20px;
+    font-weight:700;
+    margin-bottom:18px;
+    color:#2b2b2b;
+}
+
+.actions-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:14px;
+}
+
+.action-card{
+    background:white;
+    border:2px solid #eadfff;
+    border-radius:24px;
+    min-height:115px;
+    padding:18px 10px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    cursor:pointer;
+    box-shadow:0 8px 20px rgba(182,120,213,.12);
+    transition:.25s;
+}
+
+.action-card:hover{
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(182,120,213,.20);
+
+    border-color:#d7b9ff;
+}
+
+.action-card span:last-child{
+    font-size:12px;
+    font-weight:600;
+    color:#4f4f4f;
+    text-align:center;
+    line-height:15px;
+}
+
+.action-icon{
+    width:48px;
+    height:48px;
+
+    border-radius:16px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.action-icon .material-symbols-rounded{
+    font-size:24px;
+}
+
+/* Cores dos ícones */
+
+.action-pink{
+    background:#ffe4ef;
+    color:#ef5b99;
+}
+
+.action-purple{
+    background:#efe7ff;
+    color:#8158ff;
+}
+
+.action-soft-pink{
+    background:#ffddeb;
+    color:#ff5f98;
+}
+
+.action-deep-purple{
+    background:#e9deff;
+    color:#7d57ff;
+}
+
+/* ===========================
+   MENU INFERIOR
+=========================== */
+
+.bottom-nav{
+
+    position:fixed;
+    bottom:0;
+    left:50%;
+    transform:translateX(-50%);
+    width:100%;
+    max-width:430px;
+    height:72px;
+
+    background:white;
+
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+
+    border-radius:28px 28px 0 0;
+
+    box-shadow:0 -10px 30px rgba(0,0,0,.08);
+
+    z-index:999;
+
+}
+
+.nav-item{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:5px;
+
+    text-decoration:none;
+    color:#8c8c8c;
+
+    font-size:11px;
+
+    transition:.25s;
+
+}
+
+.nav-item .material-symbols-rounded{
+
+    font-size:22px;
+
+}
+
+.nav-item.active{
+
+    color:#ef5b99;
+
+}
+
+.new-button{
+
+    width:58px;
+    height:58px;
+
+    background:linear-gradient(135deg,#f8b8d5,#d6b9ff);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+
+    color:white;
+
+    box-shadow:0 10px 20px rgba(243,121,177,.35);
+
+}
+
+.new-item{
+
+    margin-top:-35px;
+
+}
+
+/* ===========================
+   TOAST
+=========================== */
+
+.app-toast{
+
+    position:fixed;
+
+    left:50%;
+    bottom:105px;
+
+    transform:translateX(-50%);
+
+    background:#222;
+
+    color:white;
+
+    padding:12px 22px;
+
+    border-radius:30px;
+
+    opacity:0;
+
+    transition:.3s;
+
+    font-size:13px;
+
+    pointer-events:none;
+
+}
+
+.app-toast.is-visible{
+
+    opacity:1;
+
+}
+/* ===========================
+   CONTROLE DAS TELAS
+=========================== */
+
+.screen{
+    display:none;
+    width:100%;
+    max-width:430px;
+    margin:0 auto;
+    padding:25px 20px 120px;
+    animation:fade .3s ease;
+}
+
+.screen.active{
+    display:block;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(10px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.home-screen.active{
+    display:block;
+}
+/* ===========================
+   CLIENTES
+=========================== */
+
+.search-box{
+
+    background:white;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:15px 18px;
+    border-radius:18px;
+    margin:20px 0;
+    box-shadow:0 6px 18px rgba(0,0,0,.05);
+
+}
+
+.search-box input{
+
+    border:none;
+    outline:none;
+    width:100%;
+    background:none;
+    font-size:14px;
+
+}
+
+.clients-list{
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+}
+
+.client-card{
+
+    background:white;
+    padding:14px;
+    border-radius:22px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+}
+
+.client-card img{
+
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    object-fit:cover;
+
+}
+
+.client-info{
+
+    flex:1;
+
+}
+
+.client-info h3{
+
+    font-size:16px;
+    margin-bottom:4px;
+
+}
+
+.client-info p{
+
+    font-size:12px;
+    color:#888;
+
+}
+/* ===========================
+   AGENDA
+=========================== */
+
+.screen-header{
+    margin-bottom:25px;
+}
+
+.screen-header h1{
+    font-size:32px;
+    font-weight:700;
+    color:#2b2b2b;
+}
+
+.screen-header p{
+    color:#8a8a8a;
+    font-size:14px;
+    margin-top:4px;
+}
+
+.calendar-card{
+    background:white;
+    border-radius:28px;
+    padding:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+    margin-bottom:20px;
+}
+
+.calendar-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.calendar-header h2{
+    font-size:22px;
+    font-weight:700;
+}
+
+.calendar-arrow{
+    width:42px;
+    height:42px;
+    border:none;
+    border-radius:14px;
+    background:#f3ebff;
+    color:#8158ff;
+    cursor:pointer;
+}
+
+.week-days{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    text-align:center;
+    margin-bottom:12px;
+    color:#999;
+    font-size:13px;
+    font-weight:600;
+}
+
+.calendar-grid{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    gap:8px;
+}
+
+.day{
+    width:42px;
+    height:42px;
+    border:none;
+    border-radius:14px;
+    background:#f8f5ff;
+    cursor:pointer;
+    position:relative;
+}
+
+.day.active{
+    background:linear-gradient(
+        135deg,
+        #f8bdd5,
+        #d7b9ff
+    );
+    color:white;
+    font-weight:700;
+}
+
+.event-dot{
+    width:6px;
+    height:6px;
+    border-radius:50%;
+    background:white;
+
+    position:absolute;
+    bottom:6px;
+    left:50%;
+
+    transform:translateX(-50%);
+}
+
+.day-summary{
+    background:white;
+    border-radius:24px;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+.day-summary h3{
+    margin-bottom:15px;
+    font-size:20px;
+}
+
+.summary-info{
+    display:flex;
+    justify-content:space-between;
+}
+
+.summary-info strong{
+    display:block;
+    font-size:22px;
+    margin-bottom:5px;
+}
+
+.summary-info span{
+    color:#888;
+    font-size:13px;
+}
+
+.appointments-list h2{
+    margin-bottom:15px;
+}
+
+.appointment-item{
+    background:white;
+    border-radius:24px;
+    padding:15px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+.appointment-item img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.appointment-item div{
+    flex:1;
+}
+
+.appointment-item h3{
+    font-size:16px;
+    margin-bottom:4px;
+}
+
+.appointment-item p{
+    font-size:13px;
+    color:#888;
+}
+
+.status{
+    padding:8px 12px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.confirm{
+    background:#e9fff1;
+    color:#14a44d;
+}
+/* ===========================
+   NOVO AGENDAMENTO
+=========================== */
+
+.form-card{
+    background:white;
+    padding:22px;
+    border-radius:28px;
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:18px;
+}
+
+.input-group label{
+    font-size:13px;
+    font-weight:600;
+    margin-bottom:8px;
+    color:#666;
+}
+
+.input-group input,
+.input-group textarea{
+    border:none;
+    background:#f7f4fb;
+    padding:14px;
+    border-radius:16px;
+    font-family:'Poppins',sans-serif;
+    outline:none;
+}
+
+.input-group textarea{
+    resize:none;
+    min-height:100px;
+}
+
+.save-btn{
+    width:100%;
+    border:none;
+    padding:16px;
+    border-radius:18px;
+    background:linear-gradient(
+        135deg,
+        #f8bdd5,
+        #d7b9ff
+    );
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+}
+/* ===========================
+   CLIENTES
+=========================== */
+
+.clients-list{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.client-card{
+
+    background:white;
+
+    padding:15px;
+
+    border-radius:24px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+    transition:.25s;
+}
+
+.client-card:hover{
+    transform:translateY(-2px);
+}
+
+.client-card img{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+.client-info{
+    flex:1;
+}
+
+.client-info h3{
+
+    font-size:15px;
+
+    margin-bottom:4px;
+
+}
+
+.client-info p{
+
+    font-size:12px;
+
+    color:#888;
+
+    margin-bottom:2px;
+
+}
+/* ===========================
+   FINANCEIRO
+=========================== */
+
+.finance-card{
+
+    background:white;
+
+    border-radius:28px;
+
+    padding:22px;
+
+    margin-bottom:18px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+}
+
+.finance-card h3{
+
+    margin-bottom:18px;
+
+    font-size:18px;
+
+    color:#2b2b2b;
+
+}
+
+.finance-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:12px 0;
+
+    border-bottom:1px solid #f0f0f0;
+
+}
+
+.finance-row:last-child{
+    border-bottom:none;
+}
+
+.finance-row span{
+    color:#666;
+}
+
+.finance-row strong{
+    color:#2b2b2b;
+}
+
+.income{
+    color:#14a44d;
+}
+
+.expense{
+    color:#ff5f98;
+}
+
+.total{
+    margin-top:5px;
+    font-size:16px;
+}
+.input-group select {
+
+    width: 100%;
+
+    height: 52px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    padding: 0 16px;
+
+    background: #f7f3ff;
+
+    color: #2b2b2b;
+
+    font-size: 14px;
+
+    font-family: 'Poppins', sans-serif;
+
+    outline: none;
+
+    transition: .3s;
+
+    cursor: pointer;
+
+}
+
+.input-group select:focus {
+
+    box-shadow: 0 0 0 3px rgba(214,185,255,.35);
+
+}
+
+.input-group option {
+
+    background: white;
+
+    color: #2b2b2b;
+
+    font-size: 14px;
+
+}
+
+.input-group select:focus {
+
+    border: 2px solid #d8b4fe;
+
+}
+.home-appointments-list{
+    max-height: 350px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-right: 4px;
+}
+
+.home-appointment-item{
+    background: #fff;
+    border-radius: 18px;
+    padding: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.05);
+}
+
+.home-appointment-item h3{
+    margin-bottom: 6px;
+}
+
+.home-appointment-item button{
+    margin-top: 10px;
+}
